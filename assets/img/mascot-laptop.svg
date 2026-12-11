@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img"><title>Плагиатик с ноутбуком</title><ellipse cx="140" cy="250" rx="70" ry="10" fill="#161412" opacity="0.12"/>
+<path d="M78 38h92l36 36v128a22 22 0 0 1-22 22H78a22 22 0 0 1-22-22V60a22 22 0 0 1 22-22z" fill="#D6FF3F" stroke="#161412" stroke-width="7" stroke-linejoin="round"/>
+<path d="M170 38v36h36" fill="#FFF6E8" stroke="#161412" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="96" cy="150" r="8" fill="#FF8AB8"/>
+<circle cx="184" cy="150" r="8" fill="#FF8AB8"/><circle cx="112" cy="112" r="14" fill="#161412"/>
+<circle cx="168" cy="112" r="14" fill="#161412"/>
+<circle cx="117" cy="106" r="5" fill="#fff"/>
+<circle cx="173" cy="106" r="5" fill="#fff"/>
+<path d="M120 156c14 12 30 12 44 0" fill="none" stroke="#161412" stroke-width="7" stroke-linecap="round"/>
+<rect x="78" y="186" width="124" height="62" rx="8" fill="#fff" stroke="#161412" stroke-width="7"/>
+<rect x="90" y="196" width="100" height="36" fill="#1c1a22"/>
+<path d="M100 214h36M100 224h22" stroke="#D6FF3F" stroke-width="4" stroke-linecap="round"/></svg>

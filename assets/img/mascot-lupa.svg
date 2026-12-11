@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img"><title>Плагиатик проверяет текст лупой</title><ellipse cx="140" cy="250" rx="70" ry="10" fill="#161412" opacity="0.12"/>
+<path d="M78 38h92l36 36v128a22 22 0 0 1-22 22H78a22 22 0 0 1-22-22V60a22 22 0 0 1 22-22z" fill="#D6FF3F" stroke="#161412" stroke-width="7" stroke-linejoin="round"/>
+<path d="M170 38v36h36" fill="#FFF6E8" stroke="#161412" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="96" cy="150" r="8" fill="#FF8AB8"/>
+<circle cx="184" cy="150" r="8" fill="#FF8AB8"/><circle cx="112" cy="118" r="14" fill="#161412"/>
+<circle cx="168" cy="118" r="14" fill="#161412"/>
+<circle cx="117" cy="112" r="5" fill="#fff"/>
+<circle cx="173" cy="112" r="5" fill="#fff"/>
+<path d="M116 164c16 16 36 16 50 0" fill="none" stroke="#161412" stroke-width="7" stroke-linecap="round"/>
+<circle cx="214" cy="188" r="28" fill="#fff" stroke="#161412" stroke-width="7"/>
+<path d="M206 188h16M214 180v16" stroke="#5B2EE0" stroke-width="4" stroke-linecap="round"/>
+<path d="M234 208l20 22" stroke="#161412" stroke-width="8" stroke-linecap="round"/></svg>

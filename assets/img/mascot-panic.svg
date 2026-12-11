@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img"><title>Плагиатик в панике</title><ellipse cx="140" cy="250" rx="70" ry="10" fill="#161412" opacity="0.12"/>
+<path d="M78 38h92l36 36v128a22 22 0 0 1-22 22H78a22 22 0 0 1-22-22V60a22 22 0 0 1 22-22z" fill="#D6FF3F" stroke="#161412" stroke-width="7" stroke-linejoin="round"/>
+<path d="M170 38v36h36" fill="#FFF6E8" stroke="#161412" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="96" cy="150" r="8" fill="#FF8AB8"/>
+<circle cx="184" cy="150" r="8" fill="#FF8AB8"/><ellipse cx="112" cy="116" rx="16" ry="20" fill="#fff" stroke="#161412" stroke-width="6"/>
+<ellipse cx="168" cy="116" rx="16" ry="20" fill="#fff" stroke="#161412" stroke-width="6"/>
+<circle cx="112" cy="122" r="5" fill="#161412"/>
+<circle cx="168" cy="122" r="5" fill="#161412"/>
+<path d="M118 168c12 8 28 6 40-8" fill="none" stroke="#161412" stroke-width="7" stroke-linecap="round"/>
+<path d="M206 70c6 16-2 22 4 34" fill="#7C5CFF" stroke="#161412" stroke-width="4"/></svg>

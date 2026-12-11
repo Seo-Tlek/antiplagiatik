@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#FFF6E8"/>
+<rect x="36" y="36" width="1128" height="558" fill="none" stroke="#161412" stroke-width="12"/>
+<rect x="70" y="78" width="280" height="64" fill="#D6FF3F" stroke="#161412" stroke-width="8"/>
+<text x="92" y="122" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#161412">antiplagiatik</text>
+<text x="70" y="280" font-family="Arial,sans-serif" font-size="64" font-weight="700" fill="#161412">Оригинальность</text>
+<text x="70" y="360" font-family="Arial,sans-serif" font-size="64" font-weight="700" fill="#161412">без фокусов</text>
+<text x="70" y="450" font-family="Arial,sans-serif" font-size="28" fill="#161412">Отчёт, цитаты, свой текст. Для диплома, курсовой и ВКР.</text>
+<circle cx="980" cy="300" r="120" fill="#D6FF3F" stroke="#161412" stroke-width="10"/>
+<circle cx="940" cy="280" r="16" fill="#161412"/>
+<circle cx="1020" cy="280" r="16" fill="#161412"/>
+<path d="M940 340c24 28 64 28 88 0" fill="none" stroke="#161412" stroke-width="10" stroke-linecap="round"/>
+</svg>
